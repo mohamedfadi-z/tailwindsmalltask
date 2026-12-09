@@ -1,15 +1,23 @@
 @import "tailwindcss";
 
-@theme{
-    --color-primary:#23A6F0;
-    --color-bg:#252B42;
-    --font-sans:"Montserrat";
+@theme {
+    --color-primary: #23A6F0;
+    --color-bg: #252B42;
+    --font-sans: "Montserrat";
 }
 
 
 @utility container {
 
- @media (width >= 96rem) {
-        max-width:1350px ;
+    @media (width >=96rem) {
+        max-width: 1350px;
     }
+}
+
+@utility normal-button {
+    @apply hover:scale-[1.05] active:scale-[0.9999999999] transition-all duration-[0.3];
+}
+
+@utility blue-button {
+    @apply hover:scale-[1.05] transition-all duration-[0.3] hover:bg-white hover:text-primary active:scale-[0.9999999999];
 }
