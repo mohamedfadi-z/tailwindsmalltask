@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme{
+    --color-primary:#23A6F0;
+    --color-bg:#252B42;
+    --font-sans:"Montserrat";
+}
+
+
+@utility container {
+
+ @media (width >= 96rem) {
+        max-width:1350px ;
+    }
+}
